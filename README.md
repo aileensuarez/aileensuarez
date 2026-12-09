@@ -16,6 +16,12 @@ I build new applications and take ownership of existing ones—including legacy 
 **Spain (CET) · Registered Autónomo · Remote B2B contracts or EOR employment**  
 Flexible working hours; I can coordinate across UTC, CET and ET.
 
+<p align="center">
+  <img src="assets/stack.svg" width="1200" alt="Technology stack: professional experience and technologies explored through public projects">
+</p>
+
+<sub>Top row: technologies used in my work. Bottom row: technologies explored through public starter projects.</sub>
+
 ## What I bring to a project
 
 | Build | Improve | Keep running |
