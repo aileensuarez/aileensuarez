@@ -1,14 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img src="assets/logo-light.svg" width="230" alt="Aileen Suarez">
-  </picture>
+  <img src="assets/header.svg" width="1200" alt="Aileen Suarez, Software Engineer. Software that scales.">
 </p>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering.png">
-  <img src="assets/engineering.gif" width="960" alt="Build. Connect. Keep it dependable. Animated connections between interface, services and data.">
-</picture>
 
 <h1 align="center">Hi, I’m Aileen.</h1>
 <p align="center"><strong>Software engineer. Independent thinking. Thoughtful engineering.</strong></p>
