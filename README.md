@@ -20,7 +20,7 @@ Flexible working hours; I can coordinate across UTC, CET and ET.
   <img src="assets/stack.svg" width="1200" alt="Technology stack: professional experience and technologies explored through public projects">
 </p>
 
-<sub>Top row: technologies used in my work. Bottom row: technologies explored through public starter projects.</sub>
+<sub>Top row: technologies used in my work. Bottom row: technologies explored through public starter templates.</sub>
 
 ## What I bring to a project
 
@@ -39,7 +39,7 @@ Flexible working hours; I can coordinate across UTC, CET and ET.
 
 ## Building in public → CodigoAi
 
-[**CodigoAi**](https://github.com/codigoai-dev) is where I publish software projects and reusable developer resources. Explore the [projects](https://codigoai.dev/projects), [starter projects](https://codigoai.dev/library/stacks), [website themes](https://codigoai.dev/library/themes), and [Cai](https://codigoai.dev/projects/cai), a lightweight conversational tool.
+[**CodigoAi**](https://github.com/codigoai-dev) is where I publish software projects and reusable developer resources. Explore the [projects](https://codigoai.dev/projects), [starter templates](https://codigoai.dev/library/stacks), [website themes](https://codigoai.dev/library/themes), and [Cai](https://codigoai.dev/projects/cai), a lightweight conversational tool.
 
 The platform includes a responsive design system with interchangeable themes and navigation layouts. Appearance preferences travel between my two websites through a validated URL-fragment handoff, without cookies or backend storage for that handoff.
 
