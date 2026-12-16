@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I’m Aileen.</h1>
-<p align="center"><strong>Software engineer. Independent thinking. Thoughtful engineering.</strong></p>
+<p align="center"><strong>Full-stack software engineer</strong></p>
 <p align="center">
   <a href="https://aileensuarez.dev">Portfolio</a> ·
   <a href="https://aileensuarez.dev/resume/">CV & experience</a> ·
@@ -11,10 +11,9 @@
   <a href="https://www.linkedin.com/in/aileensuarez/">LinkedIn</a>
 </p>
 
-I build new applications and take ownership of existing ones—including legacy and unfamiliar systems. Since 2017, my work has connected frontends, APIs, databases and automation, with attention to reliability, security and what the software costs to run.
+I build new applications and make existing ones better. I’ve worked as a full-stack software engineer since February 2017, building interfaces and APIs, working with databases, and automating workflows. I pick up new stacks quickly and take ownership of legacy or unfamiliar systems, with care for security, reliability, and what the software costs to run.
 
-**Spain (CET) · Registered Autónomo · Remote B2B contracts or EOR employment**  
-Flexible working hours; I can coordinate across UTC, CET and ET.
+I’m based in Spain (CET) and registered as an **Autónomo**. I work remotely through B2B contracts or EOR employment.
 
 <p align="center">
   <img src="assets/stack.svg" width="1200" alt="Technology stack: professional experience and technologies explored through public projects">
@@ -29,7 +28,7 @@ Flexible working hours; I can coordinate across UTC, CET and ET.
 | Full-stack applications, APIs and integrations | Legacy systems, SQL queries and web performance | Billing continuity, scheduled automation and recovery |
 | Clear ownership of core workflows and optional features | Authentication, access controls and technical SEO | Regression checks, release workflows and maintainable code |
 
-## Work I can talk about
+## Selected results
 
 - **Payment continuity:** Stripe checkout and subscription billing, with recurring payments verified through a service migration.
 - **Reliable automation:** scheduled Python workflows with automatic recovery from failures.
@@ -37,11 +36,15 @@ Flexible working hours; I can coordinate across UTC, CET and ET.
 - **Performance at scale:** thousands of legacy website pages improved to Good desktop PageSpeed ratings.
 - **End-to-end delivery:** [CodigoAi](https://codigoai.dev), built with ASP.NET Core and deployed to Linux through GitHub Actions CI/CD.
 
-## Building in public → CodigoAi
+## Building in public with CodigoAi
 
-[**CodigoAi**](https://github.com/codigoai-dev) is where I publish software projects and reusable developer resources. Explore the [projects](https://codigoai.dev/projects), [starter templates](https://codigoai.dev/library/stacks), [website themes](https://codigoai.dev/library/themes), and [Cai](https://codigoai.dev/projects/cai), a lightweight conversational tool.
+[**CodigoAi**](https://codigoai.dev) is where I share working demos, reusable starter templates, and engineering notes about the decisions behind them.
 
-The platform includes a responsive design system with interchangeable themes and navigation layouts. Appearance preferences travel between my two websites through a validated URL-fragment handoff, without cookies or backend storage for that handoff.
+- [SiteVitals](https://sitevitals.codigoai.dev/inspect) checks technical SEO and web security signals and audits npm dependencies.
+- [GustAtlas](https://gustatlas.codigoai.dev/models) compares weather forecasts across models so you can see where they agree or diverge.
+- [Cai](https://cai.codigoai.dev/) is a lightweight chatbot that follows a conversation and cites its sources without calling an AI model.
+
+[All projects](https://codigoai.dev/projects) · [Engineering notes](https://codigoai.dev/notes) · [Starter templates](https://codigoai.dev/library/stacks) · [Website themes](https://codigoai.dev/library/themes) · [CodigoAi on GitHub](https://github.com/codigoai-dev)
 
 ## My toolkit
 
@@ -52,7 +55,7 @@ The platform includes a responsive design system with interchangeable themes and
 <details>
 <summary><strong>How I work with coding agents</strong></summary>
 
-I define the requirements and architecture, provide project rules and focused context, review the changes, and verify the result. Agents help me move faster; I remain responsible for the implementation, security and testing. Findings go back into the project’s instructions and checks so the next change is easier to make.
+I use coding agents to move faster and stay responsible for the architecture, review, and testing. I define the requirements, give the agent relevant project context, and check how each change affects existing features. I carry useful findings back into the project’s instructions and checks.
 
 </details>
 
